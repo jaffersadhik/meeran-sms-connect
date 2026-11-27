@@ -255,7 +255,7 @@ function loginView(){
    +'<button class="btn full" id="lbtn" data-act="login"'+(S.blk?' disabled':'')+'>உள்நுழை</button></div>'
    +'<p class="lfoot">பதிவு செய்த நிறுவனங்களுக்கு மட்டும் · Registered institutions only</p>'
    +'<p class="lfoot" style="margin-top:4px">உங்கள் IP (Your IP): <b class="myipv">'+esc(S.ip||'…')+'</b></p>'
-   +'<p class="lfoot" style="margin-top:4px">Developed by <b>K. M. Jaffer Sadhik</b> · <a href="https://meeran-technologies.duckdns.org" target="_blank" rel="noopener" style="color:inherit">Meeran Technologies</a></p></div>';
+   +'<p class="lfoot" style="margin-top:4px">Developed by <b>K. M. Jaffer Sadhik</b> · <a href="https://meeran-technologies.smsconnect.co.in" target="_blank" rel="noopener" style="color:inherit">Meeran Technologies</a></p></div>';
 }
 /* ---- login captcha / blocked IP / "Your IP" (state lives in S so a re-render of the login page keeps it) ---- */
 function lerrShow(msg,blk){S.lerr=msg||'';S.blk=!!blk;const e=$('#lerr');if(e){e.textContent=S.lerr;e.classList.toggle('on',!!S.lerr);e.classList.toggle('blk',!!blk)}const b=$('#lbtn');if(b)b.disabled=!!blk}

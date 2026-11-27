@@ -100,7 +100,7 @@ section{padding:72px 0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .chips span{background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 11px;font-size:12.5px;font-weight:600;color:var(--leaf-d)}
 .card .go{margin-top:auto;padding-top:16px}
-.t-green{--tint:#e8f5ee}.t-gold{--tint:#fdf3d4}.t-blue{--tint:#e7f0fb}.t-pink{--tint:#fcebf0}.t-lav{--tint:#efeafb}.t-mint{--tint:#e3f6f3}
+.t-green{--tint:#e8f5ee}.t-gold{--tint:#fdf3d4}.t-blue{--tint:#e7f0fb}.t-pink{--tint:#fcebf0}.t-lav{--tint:#efeafb}.t-mint{--tint:#e3f6f3}.t-orange{--tint:#fdeedd}.t-slate{--tint:#e8edf3}
 
 /* ---------- platform ---------- */
 .plat{background:var(--leaf-l)}

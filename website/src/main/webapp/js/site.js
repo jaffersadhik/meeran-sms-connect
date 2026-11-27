@@ -16,22 +16,23 @@
 
   /* ---------- language ----------
      Every translatable element keeps its English in data-en. Tamil sits in data-ta; the other languages are
-     JSON arrays (js/lang/xx.json) in the same order as the unique English strings of the page + EXTRA. */
-  var order = [], tamil = [], map = {}, packs = {};
+     JSON objects (js/lang/xx.json) { "<English text exactly as in the page>": "<translation>" }.
+     They are looked up by the English text, so adding / moving / rewording page text never shifts the other
+     translations: a string with no entry in a pack simply stays in English. */
+  var map = {}, packs = {}, tamil = {};
   $$("[data-ta]").forEach(function (el) {
     if (el.dataset.en === undefined) el.dataset.en = el.innerHTML;      /* innerHTML: a few headings carry <em>/<b> */
     var en = el.dataset.en.trim();
-    if (order.indexOf(en) < 0) { order.push(en); tamil.push(el.getAttribute("data-ta")); }
+    if (!tamil[en]) tamil[en] = el.getAttribute("data-ta");
   });
-  EXTRA.forEach(function (e, i) { order.push(e); tamil.push(EXTRA_TA[i]); });
+  EXTRA.forEach(function (e, i) { tamil[e] = EXTRA_TA[i]; });
   packs.ta = tamil;
 
   function t(en) { return lang === "en" ? en : (map[en] || en); }
 
   function apply(l, arr) {
     lang = l;
-    map = {};
-    if (arr) order.forEach(function (en, i) { if (arr[i]) map[en] = arr[i]; });
+    map = arr || {};
     var h = document.documentElement;
     h.lang = l;
     h.dir = RTL[l] ? "rtl" : "ltr";

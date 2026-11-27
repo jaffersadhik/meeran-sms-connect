@@ -10,6 +10,8 @@ window.SITE = {
   address: "Meeran Technologies, 1/97 2nd Cross Street, Quaithemilleth Street, Palavakkam ECR, Chennai - 600041",
   landmark: "Periyar Signal, TNTJ Marqus",
   owner: "K. M. Jaffer Sadhik",          // Owner, Founder, CEO & CTO (shown in the About section, footer and search-engine data)
-  mbillUrl: "https://mbill.duckdns.org",       // the running MBill app
-  schoolUrl: "https://mschool.duckdns.org"     // the running MSchool app
+  mbillUrl: "https://mbill.smsconnect.co.in",          // the running MBill app
+  schoolUrl: "https://mschool.smsconnect.co.in",       // the running MSchool app
+  hotelUrl: "https://mbill-mhotel.smsconnect.co.in",   // the running mHotel app
+  poUrl: "https://mbill-mpo.smsconnect.co.in"          // the running Purchase Order Management app
 };

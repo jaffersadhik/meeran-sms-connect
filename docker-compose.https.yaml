@@ -14,7 +14,9 @@
 #
 # Company website (same container, port 8082) on its own address - optional:
 #   in .env also set   WEBSITE_DOMAIN=www.example.in      (A record -> this server)   then up -d again.
-#   Domain -> application:  DOMAIN = MBill (8080)   SCHOOL_DOMAIN = MSchool (8081)   WEBSITE_DOMAIN = website (8082)
+# mHotel (8083) and Purchase Order Management (8084) the same way:  HOTEL_DOMAIN=hotel.example.com   PO_DOMAIN=purchase.example.com
+#   Domain -> application:  DOMAIN = MBill (8080)   SCHOOL_DOMAIN = MSchool (8081)   HOTEL_DOMAIN = mHotel (8083)
+#                           PO_DOMAIN = Purchase Orders (8084)   WEBSITE_DOMAIN = website (8082)
 name: bhai-mobile-billing
 
 services:
@@ -30,6 +32,8 @@ services:
     environment:
       DOMAIN: ${DOMAIN:?set DOMAIN in .env}
       SCHOOL_DOMAIN: ${SCHOOL_DOMAIN:-:8081}
+      HOTEL_DOMAIN: ${HOTEL_DOMAIN:-:8083}
+      PO_DOMAIN: ${PO_DOMAIN:-:8084}
       WEBSITE_DOMAIN: ${WEBSITE_DOMAIN:-:8082}
     command: caddy run --config /etc/caddy/Caddyfile --adapter caddyfile
     volumes:
