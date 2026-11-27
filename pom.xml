@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>3.5.16</version>
+    <relativePath/>
+  </parent>
+
+  <groupId>com.bhai</groupId>
+  <artifactId>bhai-suite</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+
+  <organization>
+    <name>Meeran Technologies</name>
+    <url>https://meeran-technologies.duckdns.org</url>
+  </organization>
+  <developers>
+    <developer>
+      <name>K. M. Jaffer Sadhik</name>
+      <email>jsadhik009@gmail.com</email>
+      <organization>Meeran Technologies</organization>
+      <organizationUrl>https://meeran-technologies.duckdns.org</organizationUrl>
+      <roles>
+        <role>Owner</role>
+        <role>Founder</role>
+        <role>CEO</role>
+        <role>CTO</role>
+        <role>Developer of MBill, MSchool and the SMS platform</role>
+      </roles>
+    </developer>
+  </developers>
+  <name>Bhai Suite (Mobile Billing + MSchool + Website)</name>
+  <description>One Maven project, two WAR modules that run side by side in one Tomcat / one JVM, each with its own database</description>
+
+  <modules>
+    <module>suite-security</module>
+    <module>bhai-mobile-billing</module>
+    <module>mschool</module>
+    <module>mhotel</module>
+    <module>po-mgmt</module>
+    <module>website</module>
+  </modules>
+
+  <properties>
+    <java.version>25</java.version>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+</project>
